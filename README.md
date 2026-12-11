@@ -2,11 +2,11 @@
   <img src="images/header.svg" width="100%" alt="Elias Saffarmoghadam — Simulation & Training Engineer · Wireless Communications Researcher" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/eliassrm">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Simulation+%26+Training+Engineer+%40+D%26T+%E2%80%93+SHRail;M.Sc.+candidate+%C2%B7+ISAC+%26+wireless+sensing;WebRTC+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Python;Open+to+research+%26+PhD+collaborations" alt="Typing intro" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Genoa,_Italy-0f1e33?style=flat-square" alt="Genoa, Italy" />
@@ -150,10 +150,6 @@ I'm always happy to discuss research, engineering, and new collaboration opportu
   <a href="mailto:EliasSaffarmoghadam@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/elias-saffarmoghadam/"><img src="https://img.shields.io/badge/LinkedIn-Elias_Saffarmoghadam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/eliassrm"><img src="https://img.shields.io/badge/GitHub-eliassrm-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<p align="center">
-  <img src="images/footer.svg" width="100%" alt="Thanks for stopping by" />
 </p>
 
 <!-- 
