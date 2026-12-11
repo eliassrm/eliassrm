@@ -110,7 +110,7 @@ Multidisciplinary engineer working at the intersection of **railway simulation, 
       <code>React</code> <code>Vite</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Nginx</code>
     </td>
   </tr>
-  <tr>
+  <!-- <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/eliassrm/REST-API">FastAPI Workflow Manager</a></h3>
       <p>A modular REST API for managing workflows, commands, and role-based access.</p>
@@ -121,8 +121,8 @@ Multidisciplinary engineer working at the intersection of **railway simulation, 
       <p>A reusable, generalized refactoring of <code>al.py</code> for smart-home datasets.</p>
       <code>Python</code> <code>Pandas</code> <code>OOP</code>
     </td>
-  </tr>
-  <tr>
+  </tr> -->
+  <!-- <tr>
     <td width="50%" valign="top">
       <h3>🚦 <a href="https://github.com/eliassrm/Traffic-Managment-Sys">Traffic Management System</a></h3>
       <p>A Django backend for traffic-management workflows.</p>
@@ -133,7 +133,7 @@ Multidisciplinary engineer working at the intersection of **railway simulation, 
       <p>Personal cheatsheets and notes on Python, NumPy, scikit-learn, clean code, and Markdown.</p>
       <code>Python</code> <code>Markdown</code>
     </td>
-  </tr>
+  </tr> -->
 </table>
 
 ## 📡 Research in Motion
