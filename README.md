@@ -153,7 +153,8 @@ I'm always happy to discuss research, engineering, and new collaboration opportu
 </p>
 
 <!-- 
-## 📊 GitHub Stats
+## 📊 GitHub Stats 
+why?
 
 <p align="center">
   <a href="https://github.com/cicirello/user-statistician">
